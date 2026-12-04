@@ -115,7 +115,7 @@ linkify-it-py==2.0.3
 llvmlite==0.44.0
 loguru==0.7.3
 lxml==5.4.0
-lxml_html_clean==0.4.2
+lxml_html_clean==0.4.7
 marisa-trie==1.2.1
 markdown-it-py==3.0.0
 markdownify==1.1.0
